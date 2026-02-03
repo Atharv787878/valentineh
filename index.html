@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Valentine 💖</title>
+<style>
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+font-family:sans-serif;
+overflow:hidden;
+}
+.box{
+background:#fff;
+padding:30px;
+border-radius:20px;
+text-align:center;
+}
+button{
+padding:10px 25px;
+font-size:18px;
+border:none;
+border-radius:25px;
+margin:10px;
+cursor:pointer;
+}
+#yes{background:#ff4d6d;color:white;}
+#no{background:#aaa;color:white;position:absolute;}
+.love{
+display:none;
+text-align:center;
+color:white;
+}
+.heart{
+font-size:80px;
+animation:beat 1s infinite;
+}
+@keyframes beat{
+50%{transform:scale(1.2);}
+}
+</style>
+</head>
+<body>
+
+<div class="box" id="q">
+<h2>Will you be my Valentine? 💕</h2>
+<button id="yes">Yes 😍</button>
+<button id="no">No 😅</button>
+</div>
+
+<div class="love" id="love">
+<div class="heart">❤️</div>
+<h1>You said YES 💖</h1>
+<p>Happy Valentine’s Day 🌹</p>
+</div>
+
+<script>
+const no=document.getElementById("no");
+no.onmouseover=()=>{
+no.style.left=Math.random()*80+"vw";
+no.style.top=Math.random()*80+"vh";
+}
+document.getElementById("yes").onclick=()=>{
+document.getElementById("q").style.display="none";
+document.getElementById("love").style.display="block";
+}
+</script>
+
+</body>
+</html>
